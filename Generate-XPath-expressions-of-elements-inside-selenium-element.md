@@ -1,6 +1,6 @@
 Given a selenium element, generate XPath expressions of all button elements descendants of that element.
 
-``python
+```python
 import time
 from lxml import html, etree
 from xml2xpath import xml2xpath
