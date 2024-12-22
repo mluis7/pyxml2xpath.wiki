@@ -1,4 +1,5 @@
-Given a selenium element, generate XPath expressions of all button elements descendants of that element.
+Given a selenium element, generate XPath expressions of all button elements descendants of that element.  
+In other words: programmatically generate xpath expressions to be used by selenium.
 
 ```python
 import time
