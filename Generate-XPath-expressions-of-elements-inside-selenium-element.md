@@ -40,7 +40,7 @@ try:
         button = tree.xpath(x[0])[0]
         print(f"Label: '{button.text.strip()}', xpath: {x[0]}")
         # click it?
-        # button_sel = driver.find_element("xpath", button)
+        # button_sel = driver.find_element("xpath", x[0])
         # button_sel.click()
 finally:
     driver.quit()
